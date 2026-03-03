@@ -1,0 +1,30 @@
+# Core Deep Learning
+torch>=2.0.0
+diffusers>=0.25.0
+transformers>=4.35.0
+accelerate>=0.24.0
+safetensors>=0.4.0
+
+# ControlNet & Preprocessing
+controlnet-aux>=0.0.7
+
+# Face Recognition
+insightface>=0.7.3
+onnxruntime-gpu>=1.16.0  # For GPU, use onnxruntime for CPU-only
+
+# Vector Search
+faiss-cpu>=1.7.4  # Use faiss-gpu if you have CUDA installed
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy<2.0  # InsightFace requires numpy < 2.0
+matplotlib>=3.7.0
+
+# FastAPI Backend
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Optional but Recommended
+xformers>=0.0.22  # For memory-efficient attention (GPU only)

@@ -1,0 +1,160 @@
+{
+  "sketch_path": "uploads\\sketch_20260224_140646.jpg",
+  "generated_faces": [
+    "results\\20260224_143957\\generated_face_1.jpg",
+    "results\\20260224_143957\\generated_face_2.jpg",
+    "results\\20260224_143957\\generated_face_3.jpg",
+    "results\\20260224_143957\\generated_face_4.jpg"
+  ],
+  "database_size": 48,
+  "num_variations": 4,
+  "gender": "male",
+  "top_k": 5,
+  "all_matches": [
+    {
+      "generated_face": "results\\20260224_143957\\generated_face_1.jpg",
+      "matches": [
+        {
+          "rank": 1,
+          "filename": "photo_10_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_10_2026-02-16_11-21-01.jpg",
+          "similarity": 21.41425609588623
+        },
+        {
+          "rank": 2,
+          "filename": "photo_19_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_19_2026-02-16_11-21-01.jpg",
+          "similarity": 16.016149520874023
+        },
+        {
+          "rank": 3,
+          "filename": "photo_1_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_1_2026-02-16_11-21-01.jpg",
+          "similarity": 10.5720654129982
+        },
+        {
+          "rank": 4,
+          "filename": "photo_7_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_7_2026-02-16_11-21-01.jpg",
+          "similarity": 10.065793991088867
+        },
+        {
+          "rank": 5,
+          "filename": "photo_10_2026-02-16_11-21-22.jpg",
+          "filepath": "database\\images\\photo_10_2026-02-16_11-21-22.jpg",
+          "similarity": 8.648563921451569
+        }
+      ]
+    },
+    {
+      "generated_face": "results\\20260224_143957\\generated_face_2.jpg",
+      "matches": [
+        {
+          "rank": 1,
+          "filename": "photo_26_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_26_2026-02-16_11-21-01.jpg",
+          "similarity": 25.257277488708496
+        },
+        {
+          "rank": 2,
+          "filename": "710722104055.png",
+          "filepath": "database\\images\\710722104055.png",
+          "similarity": 23.614686727523804
+        },
+        {
+          "rank": 3,
+          "filename": "photo_10_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_10_2026-02-16_11-21-01.jpg",
+          "similarity": 22.2577303647995
+        },
+        {
+          "rank": 4,
+          "filename": "photo_12_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_12_2026-02-16_11-21-01.jpg",
+          "similarity": 13.963624835014343
+        },
+        {
+          "rank": 5,
+          "filename": "photo_17_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_17_2026-02-16_11-21-01.jpg",
+          "similarity": 13.551104068756104
+        }
+      ]
+    },
+    {
+      "generated_face": "results\\20260224_143957\\generated_face_3.jpg",
+      "matches": [
+        {
+          "rank": 1,
+          "filename": "photo_28_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_28_2026-02-16_11-21-01.jpg",
+          "similarity": 20.232635736465454
+        },
+        {
+          "rank": 2,
+          "filename": "photo_1_2026-02-16_11-21-22.jpg",
+          "filepath": "database\\images\\photo_1_2026-02-16_11-21-22.jpg",
+          "similarity": 19.51531320810318
+        },
+        {
+          "rank": 3,
+          "filename": "photo_3_2026-02-16_11-21-22.jpg",
+          "filepath": "database\\images\\photo_3_2026-02-16_11-21-22.jpg",
+          "similarity": 16.755324602127075
+        },
+        {
+          "rank": 4,
+          "filename": "photo_2_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_2_2026-02-16_11-21-01.jpg",
+          "similarity": 16.631856560707092
+        },
+        {
+          "rank": 5,
+          "filename": "710722104055.png",
+          "filepath": "database\\images\\710722104055.png",
+          "similarity": 15.92511534690857
+        }
+      ]
+    },
+    {
+      "generated_face": "results\\20260224_143957\\generated_face_4.jpg",
+      "matches": [
+        {
+          "rank": 1,
+          "filename": "photo_1_2026-02-16_11-21-22.jpg",
+          "filepath": "database\\images\\photo_1_2026-02-16_11-21-22.jpg",
+          "similarity": 24.73609149456024
+        },
+        {
+          "rank": 2,
+          "filename": "photo_23_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_23_2026-02-16_11-21-01.jpg",
+          "similarity": 17.016062140464783
+        },
+        {
+          "rank": 3,
+          "filename": "photo_5_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_5_2026-02-16_11-21-01.jpg",
+          "similarity": 15.786346793174744
+        },
+        {
+          "rank": 4,
+          "filename": "photo_2_2026-02-16_11-21-01.jpg",
+          "filepath": "database\\images\\photo_2_2026-02-16_11-21-01.jpg",
+          "similarity": 13.165503740310669
+        },
+        {
+          "rank": 5,
+          "filename": "photo_10_2026-02-16_11-21-22.jpg",
+          "filepath": "database\\images\\photo_10_2026-02-16_11-21-22.jpg",
+          "similarity": 13.07571828365326
+        }
+      ]
+    }
+  ],
+  "visualizations": {
+    "best_match": "results\\20260224_143957\\best_match_visualization.png",
+    "all_faces": "results\\20260224_143957\\all_generated_faces.png",
+    "preprocessed_sketch": "results\\20260224_143957\\preprocessed_sketch.png"
+  }
+}

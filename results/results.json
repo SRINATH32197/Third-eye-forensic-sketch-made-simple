@@ -1,0 +1,32 @@
+[
+  {
+    "rank": 1,
+    "filename": "photo_19_2026-02-16_11-21-01.jpg",
+    "filepath": "database\\images\\photo_19_2026-02-16_11-21-01.jpg",
+    "similarity": 15.297876298427582
+  },
+  {
+    "rank": 2,
+    "filename": "photo_10_2026-02-16_11-21-01.jpg",
+    "filepath": "database\\images\\photo_10_2026-02-16_11-21-01.jpg",
+    "similarity": 13.734157383441925
+  },
+  {
+    "rank": 3,
+    "filename": "photo_1_2026-02-16_11-21-22.jpg",
+    "filepath": "database\\images\\photo_1_2026-02-16_11-21-22.jpg",
+    "similarity": 13.06736171245575
+  },
+  {
+    "rank": 4,
+    "filename": "photo_16_2026-02-16_11-21-01.jpg",
+    "filepath": "database\\images\\photo_16_2026-02-16_11-21-01.jpg",
+    "similarity": 11.914495378732681
+  },
+  {
+    "rank": 5,
+    "filename": "photo_2_2026-02-16_11-21-01.jpg",
+    "filepath": "database\\images\\photo_2_2026-02-16_11-21-01.jpg",
+    "similarity": 10.261323302984238
+  }
+]

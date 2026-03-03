@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #060d06;
+  --bg2: #081008;
+  --bg3: #0c180c;
+  --green: #00ff88;
+  --cyan: #00e5ff;
+  --amber: #ffb300;
+  --red: #ff1744;
+  --dim: rgba(0, 255, 136, 0.08);
+  --border: rgba(0, 255, 136, 0.18);
+  --text: #b0ffcc;
+  --muted: rgba(0, 255, 136, 0.35);
+  --mono: 'Share Tech Mono', monospace;
+  --title: 'Orbitron', sans-serif;
+}
+
+body {
+  font-family: var(--mono);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#root {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--green);
+  border-radius: 2px;
+}
+
+/* ── Grid background ── */
+.grid-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(0, 255, 136, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 136, 0.025) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* scanlines */
+.scanlines {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background: repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0, 0, 0, 0.07) 3px, rgba(0, 0, 0, 0.07) 4px);
+}
+
+/* ── Corner bracket mixin ── */
+.hud {
+  position: relative;
+}
+
+.hud::before,
+.hud::after,
+.hud>.hud-i::before,
+.hud>.hud-i::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  z-index: 3;
+}
+
+.hud::before {
+  top: 0;
+  left: 0;
+  border-top: 2px solid var(--green);
+  border-left: 2px solid var(--green);
+}
+
+.hud::after {
+  top: 0;
+  right: 0;
+  border-top: 2px solid var(--green);
+  border-right: 2px solid var(--green);
+}
+
+.hud>.hud-i::before {
+  bottom: 0;
+  left: 0;
+  border-bottom: 2px solid var(--green);
+  border-left: 2px solid var(--green);
+}
+
+.hud>.hud-i::after {
+  bottom: 0;
+  right: 0;
+  border-bottom: 2px solid var(--green);
+  border-right: 2px solid var(--green);
+}
+
+.hud-c::before,
+.hud-c::after,
+.hud-c>.hud-i::before,
+.hud-c>.hud-i::after {
+  border-color: var(--cyan) !important;
+}
+
+.hud-a::before,
+.hud-a::after,
+.hud-a>.hud-i::before,
+.hud-a>.hud-i::after {
+  border-color: var(--amber) !important;
+}
+
+/* ── Panel ── */
+.panel {
+  background: rgba(8, 16, 8, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  backdrop-filter: blur(6px);
+  position: relative;
+  overflow: hidden;
+}
+
+.panel-cyan {
+  border-color: rgba(0, 229, 255, 0.2);
+}
+
+/* ── Panel header ── */
+.ph {
+  font-family: var(--title);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--green);
+  text-transform: uppercase;
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ph-sub {
+  font-family: var(--mono);
+  font-size: 8px;
+  color: var(--cyan);
+  margin-top: 1px;
+}
+
+/* ── Neon glow ── */
+.glow-g {
+  text-shadow: 0 0 8px rgba(0, 255, 136, 0.7);
+}
+
+.glow-c {
+  text-shadow: 0 0 8px rgba(0, 229, 255, 0.7);
+}
+
+.glow-a {
+  text-shadow: 0 0 8px rgba(255, 179, 0, 0.7);
+}
+
+/* ── Scan line animation ── */
+@keyframes scan {
+  0% {
+    top: -4px
+  }
+
+  100% {
+    top: 104%
+  }
+}
+
+.scan-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  pointer-events: none;
+  background: linear-gradient(transparent, var(--green), transparent);
+  box-shadow: 0 0 10px var(--green);
+  animation: scan 2.4s linear infinite;
+}
+
+.scan-line-c {
+  background: linear-gradient(transparent, var(--cyan), transparent);
+  box-shadow: 0 0 10px var(--cyan);
+}
+
+/* ── Fingerprint ring ── */
+@keyframes fp-ring {
+
+  0%,
+  100% {
+    opacity: .5;
+    transform: scale(1)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.03)
+  }
+}
+
+.fp-ring {
+  animation: fp-ring 2s ease-in-out infinite;
+}
+
+@keyframes fp-ring2 {
+
+  0%,
+  100% {
+    opacity: .3;
+    transform: scale(1)
+  }
+
+  50% {
+    opacity: .8;
+    transform: scale(1.05)
+  }
+}
+
+.fp-ring2 {
+  animation: fp-ring2 2s ease-in-out infinite;
+  animation-delay: .5s;
+}
+
+/* ── Blink ── */
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 1
+  }
+
+  50% {
+    opacity: 0
+  }
+}
+
+.blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* ── Glitch ── */
+@keyframes glitch {
+
+  0%,
+  90%,
+  100% {
+    transform: translate(0);
+    clip-path: none
+  }
+
+  91% {
+    transform: translate(-2px, 1px);
+    clip-path: inset(20% 0 40% 0)
+  }
+
+  93% {
+    transform: translate(2px, -1px);
+    clip-path: inset(60% 0 10% 0)
+  }
+
+  95% {
+    transform: translate(0);
+    clip-path: none
+  }
+}
+
+.glitch {
+  animation: glitch 5s infinite;
+}
+
+/* ── Waveform ── */
+@keyframes wave-shift {
+  0% {
+    stroke-dashoffset: 0
+  }
+
+  100% {
+    stroke-dashoffset: -200
+  }
+}
+
+/* ── Spin ── */
+@keyframes spin {
+  to {
+    transform: rotate(360deg)
+  }
+}
+
+@keyframes spin-r {
+  to {
+    transform: rotate(-360deg)
+  }
+}
+
+/* ── Data scroll ── */
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0)
+  }
+
+  100% {
+    transform: translateY(-50%)
+  }
+}
+
+.scroll-up {
+  animation: scroll-up 12s linear infinite;
+}
+
+/* ── Ticker pulse ── */
+@keyframes pulse-dot {
+
+  0%,
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 6px var(--green)
+  }
+
+  50% {
+    opacity: .3;
+    box-shadow: none
+  }
+}
+
+.pulse-dot {
+  animation: pulse-dot 1.4s ease-in-out infinite;
+}
+
+/* ── Confidence bar fill ── */
+@keyframes bar-fill {
+  from {
+    width: 0
+  }
+}
+
+/* ── Threat gauge needle ── */
+@keyframes needle-in {
+  from {
+    transform: rotate(-90deg)
+  }
+}
+
+/* ── Upload zone ── */
+.upload-zone:hover {
+  border-color: var(--cyan) !important;
+  background: rgba(0, 229, 255, .03) !important;
+}
