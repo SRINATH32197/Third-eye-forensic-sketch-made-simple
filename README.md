@@ -264,5 +264,3 @@ python api.py
 **For detailed instructions, see [QUICKSTART.md](QUICKSTART.md)**
 
 ---
-
-Made with ❤️ using AI
